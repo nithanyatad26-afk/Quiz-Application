@@ -79,3 +79,7 @@ After completing the quiz, the student's score, percentage and performance are d
 - Department: Artificial Intelligence and Data Science
 - Academic Year: 2026–2027
 - Semester: I
+- ## 10. Output Screenshots
+
+The following screenshots show the output of the Quiz Application.
+![Quiz Application Output]( )
