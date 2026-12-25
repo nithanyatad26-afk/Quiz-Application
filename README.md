@@ -82,4 +82,6 @@ After completing the quiz, the student's score, percentage and performance are d
 - ## 10. Output Screenshots
 
 The following screenshots show the output of the Quiz Application.
-![Quiz Application Output](WhatsApp Image 2026-12-25 at 8.20.30 PM 1.jpeg WhatsApp Image 2026-12-25 at 8.20.30 PM 2.jpeg  )
+![Quiz Application Output]( )
+![Quiz Application Output]( )
+
